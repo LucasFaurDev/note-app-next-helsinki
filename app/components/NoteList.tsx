@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { Note } from "../interfaces/Note";
+import { Note } from "../app/interfaces/Note";
 
 const NoteList = ({ notes }: { notes: Note[] }) => {
   const [showImportant, setShowImportant] = useState(false);
